@@ -1,6 +1,6 @@
 ## 👋 Hi there, I'm Tormi 
 
-I am a former 👮, still working within the digital forensic field. When I was a kid I was programming on my Commodore 64, then life happened and I forgot that part of my life. In 2025 I found back to my old hobby, and now I am coding on several projects.
+I am a former 👮, still working within the digital forensic field. When I was a kid I was programming on my Commodore 64, then life happened and I forgot that part of my life. In 2025 I found back to my old hobby, and now I am (vibe)coding on several projects.
 
 ## What I do
 
@@ -17,7 +17,7 @@ Together with my wife, we are in the vacation rental business in Norway and Spai
 
 
 ## 🧰 Currently working on
-- 🔭 I’m currently working on ... A private contract and email generator hub, an investigator tool, and more.
+- 🔭 I’m currently working on ... bookeeping apps, investigator tools, Leagues 4 Friends and more.
 
 ## ☀️ Our vacation homes
 🏖️ Spain - Casa Alise - https://casaalise.eu
@@ -27,6 +27,8 @@ Together with my wife, we are in the vacation rental business in Norway and Spai
 🏔️ Norway - Sansel Cabin - https://vossrental.no
 
 🏙️ Norway - Villa Bjørge - https://villabjorge.no
+
+🏙️ Norway - Villa Bjørge - https://sansel.no
 
 If you were to book with us, it's definitively the cheapest to contact me directly instead of through official booking channels.
 
